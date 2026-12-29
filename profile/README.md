@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/romgenie-archive-repostiory/.github/main/profile/assets/banner.jpg" alt="Pixel-art vault library at night: shelves of archived tapes and binders, vintage computer terminals glowing under lamps, and a brass orrery at the end of the hall" width="100%">
+<img src="https://raw.githubusercontent.com/romgenie-archive/.github/main/profile/assets/banner.jpg" alt="romgenie archive: plain dark slate banner" width="100%">
 
-# romgenie-archive-repostiory
+# romgenie-archive
 
 **A quiet vault for retired repositories.**
 
@@ -8,8 +8,8 @@ This organization holds archived work that is no longer maintained. Most of it i
 
 ## Public repositories
 
-- [.github](https://github.com/romgenie-archive-repostiory/.github): Organization profile for romgenie-archive-repostiory.
+- [.github](https://github.com/romgenie-archive/.github): Organization profile for romgenie-archive.
 
 ## Public archived repositories
 
-- [cookbook](https://github.com/romgenie-archive-repostiory/cookbook): Archived Jupyter notebook for a harmonic swarm task-scheduling simulation; no longer maintained.
+- [cookbook](https://github.com/romgenie-archive/cookbook): Archived Jupyter notebook for a harmonic swarm task-scheduling simulation; no longer maintained.
